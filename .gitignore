@@ -1,0 +1,16 @@
+.Rhistory
+.Rapp.history
+*-Ex.R
+.Rproj.user/
+.Rproj.user
+vignettes/*.html
+vignettes/*.pdf
+.claude
+docs
+revdep/*
+Rplots.pdf
+*.tar.gz
+*.Rcheck
+src/*.o
+src/*.so
+src/*.dll

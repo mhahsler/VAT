@@ -1,0 +1,13 @@
+^.*\.Rproj$
+^\.Rproj\.user$
+^LICENSE
+^README\.Rmd$
+^_pkgdown\.yml$
+^docs$
+^pkgdown$
+^\.github$
+^\.claude$
+^cran-comments\.md$
+^revdep$
+^Rplots\.pdf$
+^vignettes/figures/.*\.R$

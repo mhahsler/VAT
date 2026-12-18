@@ -1,0 +1,43 @@
+url: https://michael.hahsler.net/VAT/
+template:
+  bootstrap: 5
+  math-rendering: mathjax
+
+toc:
+  depth: 3
+
+articles:
+- title: How-to Guides
+  navbar: How-to Guides
+  contents: [visual_patterns, clustering, sampling]
+
+reference:
+- title: Visual Assessment of Clustering Tendency
+  desc: Reordered dissimilarity matrix images that show the cluster structure.
+  contents:
+  - VAT
+- title: Scalable VAT for Large Data Sets
+  desc: VAT and iVAT on a maximin random sample of the objects.
+  contents:
+  - sVAT
+- title: Distance Transformations
+  desc: Dissimilarities that make cluster structure easier to see.
+  contents:
+  - dist_transform
+- title: Estimating the Number of Clusters
+  desc: Diagonal tracing on the ordered dissimilarity matrix.
+  contents:
+  - VATdt
+- title: Cophenetic VAT
+  desc: Cophenetic distances of a hierarchical clustering as an image.
+  contents:
+  - copheneticVAT
+- title: Data Sets
+  desc: Simulated data for examples.
+  contents:
+  - create_lines_data
+  - create_mixture_data
+- title: Plots of an Order
+  desc: Inspect the order created by a seriation method.
+  contents:
+  - profile_plot

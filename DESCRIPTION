@@ -1,0 +1,35 @@
+Package: VAT
+Type: Package
+Title: Visual Assessment of Clustering Tendency
+Version: 0.1.0
+Date: 2026-xx-xx
+Authors@R: c(
+	person("Michael", "Hahsler", role = c("aut", "cre", "cph"),
+	  email = "mhahsler@lyle.smu.edu",
+	  comment = c(ORCID = "0000-0003-2716-1405")))
+Description: Implements the visual assessment of cluster tendency
+    (VAT) method introduced by Bezdek and Hathaway (2002) <doi:10.1109/IJCNN.2002.1007487> and
+    its variants.
+URL: https://github.com/mhahsler/VAT, https://michael.hahsler.net/VAT/
+BugReports: https://github.com/mhahsler/VAT/issues
+Depends: R (>= 4.3.0),
+  seriation (>= 1.6.1)
+Imports: graphics,
+  stats,
+  utils
+Suggests: cba,
+  cluster,
+  dbscan (>= 1.2.7),
+  dplyr,
+  ggplot2,
+  knitr,
+  rmarkdown,
+  scales,
+  testthat (>= 3.0.0)
+Encoding: UTF-8
+Roxygen: list(markdown = TRUE)
+VignetteBuilder: knitr
+Config/testthat/edition: 3
+License: GPL-3
+Copyright: All code is Copyright (C) Michael Hahsler
+Config/roxygen2/version: 8.1.1
